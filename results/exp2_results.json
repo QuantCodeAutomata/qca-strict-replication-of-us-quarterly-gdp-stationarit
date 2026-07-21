@@ -1,0 +1,28 @@
+{
+  "best_series": "GDPC96",
+  "best_match_score": 0.8538909808636572,
+  "candidate_count": 3,
+  "forecast_sensitivity": {
+    "in_sample": {
+      "n_obs": 254,
+      "rmse": 0.009050912515465064,
+      "mae": 0.006671075864615648,
+      "mape": 163.8800911016064,
+      "theil_u": 0.42071987257647964,
+      "bias_prop": 6.386345924284696e-06,
+      "variance_prop": 0.43732119504808675,
+      "covariance_prop": 0.5626724186059889
+    },
+    "one_step_ahead": {
+      "n_obs": 254,
+      "rmse": 0.009050912515465064,
+      "mae": 0.006671075864615648,
+      "mape": 163.8800911016064,
+      "theil_u": 0.42071987257647964,
+      "bias_prop": 6.386345924284696e-06,
+      "variance_prop": 0.43732119504808675,
+      "covariance_prop": 0.5626724186059889
+    }
+  },
+  "normality_conclusion": "NORMALITY REJECTED"
+}

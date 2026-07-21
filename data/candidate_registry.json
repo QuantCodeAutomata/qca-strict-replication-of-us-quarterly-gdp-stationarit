@@ -1,0 +1,35 @@
+{
+  "GDPC1": {
+    "description": "Real GDP, SA, SAAR, Chained 2012 dollars (current base)",
+    "n": 255,
+    "mean": 7975.907533333334,
+    "median": 7181.743,
+    "min": 2172.432,
+    "max": 16943.291,
+    "std": 4528.5089490118535,
+    "score": 1.2610107223924416,
+    "status": "ok"
+  },
+  "GDPC96": {
+    "description": "Real GDP, SA, SAAR, Chained 1996 dollars (legacy)",
+    "n": 255,
+    "mean": 7091.701101960784,
+    "median": 6382.892,
+    "min": 1930.315,
+    "max": 14991.784,
+    "std": 4025.6232613487687,
+    "score": 0.5600110031265224,
+    "status": "ok"
+  },
+  "GDP": {
+    "description": "Nominal GDP, SA, SAAR, Billions of dollars",
+    "n": 255,
+    "mean": 4457.899360784313,
+    "median": 2476.949,
+    "min": 243.164,
+    "max": 15141.607,
+    "std": 4569.715452592799,
+    "score": 2.148216286622431,
+    "status": "ok"
+  }
+}
